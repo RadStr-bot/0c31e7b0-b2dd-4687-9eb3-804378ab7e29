@@ -1,0 +1,21 @@
+{
+  "iri": "http://dataspecer.com/packages/local-root/0c31e7b0-b2dd-4687-9eb3-804378ab7e29/1619a4da-d4c7-4f8e-a7e3-542dbc829943/3b9fd36f-0e57-4773-b595-e5d38ba515bc",
+  "projectIri": "6be7f158-028f-4ea1-a947-46d227c014d5",
+  "types": [
+    "https://dataspecer.com/core/model-descriptor/pim-store-wrapper"
+  ],
+  "userMetadata": {
+    "documentBaseUrl": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+    "label": {
+      "en": "ODRL22"
+    }
+  },
+  "metadata": {
+    "creationDate": "2026-04-06T19:39:54.221Z",
+    "modificationDate": "2026-04-06T19:40:22.443Z"
+  },
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedAt": "2026-04-06T19:40:27.201Z",
+  "_exportedBy": "http://localhost:3100"
+}

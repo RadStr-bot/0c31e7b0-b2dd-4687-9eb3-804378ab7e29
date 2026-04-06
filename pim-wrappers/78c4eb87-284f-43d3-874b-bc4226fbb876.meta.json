@@ -1,0 +1,21 @@
+{
+  "iri": "http://dataspecer.com/packages/local-root/0c31e7b0-b2dd-4687-9eb3-804378ab7e29/42d5ef9d-b8c4-4859-999b-b7706ba50e35",
+  "projectIri": "78c4eb87-284f-43d3-874b-bc4226fbb876",
+  "types": [
+    "https://dataspecer.com/core/model-descriptor/pim-store-wrapper"
+  ],
+  "userMetadata": {
+    "documentBaseUrl": "https://op.europa.eu/documents/3938058/11669184/eli.owl/",
+    "label": {
+      "en": "eli"
+    }
+  },
+  "metadata": {
+    "creationDate": "2026-04-06T19:39:50.181Z",
+    "modificationDate": "2026-04-06T19:40:22.156Z"
+  },
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedAt": "2026-04-06T19:40:27.185Z",
+  "_exportedBy": "http://localhost:3100"
+}

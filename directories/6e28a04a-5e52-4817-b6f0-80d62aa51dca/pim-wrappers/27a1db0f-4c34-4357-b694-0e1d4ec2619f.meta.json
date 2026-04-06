@@ -1,0 +1,21 @@
+{
+  "iri": "http://dataspecer.com/packages/local-root/0c31e7b0-b2dd-4687-9eb3-804378ab7e29/1619a4da-d4c7-4f8e-a7e3-542dbc829943/c2b73d26-93f8-479a-b81d-f8aa5ffec210",
+  "projectIri": "27a1db0f-4c34-4357-b694-0e1d4ec2619f",
+  "types": [
+    "https://dataspecer.com/core/model-descriptor/pim-store-wrapper"
+  ],
+  "userMetadata": {
+    "documentBaseUrl": "https://www.w3.org/ns/legacy_locn.ttl",
+    "label": {
+      "en": "legacy_locn"
+    }
+  },
+  "metadata": {
+    "creationDate": "2026-04-06T19:39:52.735Z",
+    "modificationDate": "2026-04-06T19:40:22.342Z"
+  },
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedAt": "2026-04-06T19:40:27.197Z",
+  "_exportedBy": "http://localhost:3100"
+}

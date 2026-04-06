@@ -1,0 +1,16 @@
+{
+  "iri": "http://dataspecer.com/packages/local-root/0c31e7b0-b2dd-4687-9eb3-804378ab7e29/1619a4da-d4c7-4f8e-a7e3-542dbc829943/generator-configuration",
+  "projectIri": "9d54ed30-60bc-47dc-82b0-318a7d594b1b",
+  "types": [
+    "http://dataspecer.com/resources/v1/generator-configuration"
+  ],
+  "userMetadata": {},
+  "metadata": {
+    "creationDate": "2026-04-06T19:39:51.101Z",
+    "modificationDate": "2026-04-06T19:40:22.207Z"
+  },
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedAt": "2026-04-06T19:40:27.192Z",
+  "_exportedBy": "http://localhost:3100"
+}

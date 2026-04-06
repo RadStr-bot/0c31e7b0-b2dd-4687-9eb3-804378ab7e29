@@ -1,0 +1,21 @@
+{
+  "iri": "http://dataspecer.com/packages/local-root/0c31e7b0-b2dd-4687-9eb3-804378ab7e29/1619a4da-d4c7-4f8e-a7e3-542dbc829943/2b287c24-effa-44be-adcf-2af02c54733c",
+  "projectIri": "5bf83618-3778-43ce-876d-e71e0eb47e28",
+  "types": [
+    "https://dataspecer.com/core/model-descriptor/pim-store-wrapper"
+  ],
+  "userMetadata": {
+    "documentBaseUrl": "https://www.w3.org/ns/prov-o",
+    "label": {
+      "en": "prov-o"
+    }
+  },
+  "metadata": {
+    "creationDate": "2026-04-06T19:39:56.239Z",
+    "modificationDate": "2026-04-06T19:40:22.537Z"
+  },
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedAt": "2026-04-06T19:40:27.205Z",
+  "_exportedBy": "http://localhost:3100"
+}
