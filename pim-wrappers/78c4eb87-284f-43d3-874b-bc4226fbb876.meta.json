@@ -1,5 +1,5 @@
 {
-  "iri": "http://dataspecer.com/packages/local-root/0c31e7b0-b2dd-4687-9eb3-804378ab7e29/42d5ef9d-b8c4-4859-999b-b7706ba50e35",
+  "iri": "9fa55840-147f-4b2e-af29-2936b020f0cc",
   "projectIri": "78c4eb87-284f-43d3-874b-bc4226fbb876",
   "types": [
     "https://dataspecer.com/core/model-descriptor/pim-store-wrapper"
@@ -11,11 +11,11 @@
     }
   },
   "metadata": {
-    "creationDate": "2026-04-06T19:39:50.181Z",
-    "modificationDate": "2026-04-06T19:40:22.156Z"
+    "creationDate": "2026-04-06T20:10:27.757Z",
+    "modificationDate": "2026-04-06T20:10:28.750Z"
   },
   "_version": 1,
   "_exportVersion": 2,
-  "_exportedAt": "2026-04-06T19:40:27.185Z",
+  "_exportedAt": "2026-04-06T20:11:39.789Z",
   "_exportedBy": "http://localhost:3100"
 }

@@ -1,6 +1,6 @@
 {
   "type": "https://dataspecer.com/core/model-descriptor/pim-store-wrapper",
-  "id": "http://dataspecer.com/packages/local-root/0c31e7b0-b2dd-4687-9eb3-804378ab7e29/1619a4da-d4c7-4f8e-a7e3-542dbc829943/c2b73d26-93f8-479a-b81d-f8aa5ffec210",
+  "id": "d4da3d2a-95ef-49fa-9fdb-1985f4f0c12f",
   "alias": "legacy_locn",
   "pimStore": {
     "resources": {

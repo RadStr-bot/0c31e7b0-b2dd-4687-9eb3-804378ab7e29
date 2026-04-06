@@ -1,6 +1,6 @@
 {
   "type": "https://dataspecer.com/core/model-descriptor/pim-store-wrapper",
-  "id": "http://dataspecer.com/packages/local-root/0c31e7b0-b2dd-4687-9eb3-804378ab7e29/1619a4da-d4c7-4f8e-a7e3-542dbc829943/7f76b115-ca6b-4fae-ad34-4962c3a1a2b0",
+  "id": "3739afa8-549b-43bf-80f7-53c09f8d049f",
   "alias": "spdx-ontology",
   "pimStore": {
     "resources": {

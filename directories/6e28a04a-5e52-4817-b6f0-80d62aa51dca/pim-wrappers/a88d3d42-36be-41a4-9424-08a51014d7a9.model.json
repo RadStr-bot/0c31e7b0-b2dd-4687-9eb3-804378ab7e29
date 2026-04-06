@@ -1,6 +1,6 @@
 {
   "type": "https://dataspecer.com/core/model-descriptor/pim-store-wrapper",
-  "id": "http://dataspecer.com/packages/local-root/0c31e7b0-b2dd-4687-9eb3-804378ab7e29/1619a4da-d4c7-4f8e-a7e3-542dbc829943/5e3659d7-e5f0-4227-9706-f8188ee207a6",
+  "id": "f440cdf9-ca30-4b1a-8625-ace5da2f644e",
   "alias": "rdfs",
   "pimStore": {
     "resources": {

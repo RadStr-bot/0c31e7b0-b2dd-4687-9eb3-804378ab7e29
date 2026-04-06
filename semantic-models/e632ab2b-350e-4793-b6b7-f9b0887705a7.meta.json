@@ -1,5 +1,5 @@
 {
-  "iri": "http://dataspecer.com/packages/local-root/0c31e7b0-b2dd-4687-9eb3-804378ab7e29/profile",
+  "iri": "4e26ba79-bd78-4e18-9113-0ca2986837ba",
   "projectIri": "e632ab2b-350e-4793-b6b7-f9b0887705a7",
   "types": [
     "http://dataspecer.com/resources/local/semantic-model"
@@ -12,11 +12,11 @@
     "documentBaseUrl": "https://mff-uk.github.io/specifications/dcat-ap/"
   },
   "metadata": {
-    "creationDate": "2026-04-06T19:39:58.352Z",
-    "modificationDate": "2026-04-06T19:40:22.745Z"
+    "creationDate": "2026-04-06T20:10:28.670Z",
+    "modificationDate": "2026-04-06T20:10:28.987Z"
   },
   "_version": 1,
   "_exportVersion": 2,
-  "_exportedAt": "2026-04-06T19:40:27.213Z",
+  "_exportedAt": "2026-04-06T20:11:39.820Z",
   "_exportedBy": "http://localhost:3100"
 }

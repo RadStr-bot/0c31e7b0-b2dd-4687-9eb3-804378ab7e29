@@ -1,6 +1,6 @@
 {
   "type": "https://dataspecer.com/core/model-descriptor/pim-store-wrapper",
-  "id": "http://dataspecer.com/packages/local-root/0c31e7b0-b2dd-4687-9eb3-804378ab7e29/1619a4da-d4c7-4f8e-a7e3-542dbc829943/79dd3c26-c615-49c3-8a26-3de047aa9ad5",
+  "id": "5bf1966e-5dc3-4c83-a162-beb1c4f15768",
   "alias": "skos",
   "pimStore": {
     "resources": {
