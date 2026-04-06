@@ -1,5 +1,5 @@
 {
-  "modelId": "http://dataspecer.com/packages/local-root/0c31e7b0-b2dd-4687-9eb3-804378ab7e29/1619a4da-d4c7-4f8e-a7e3-542dbc829943/profile",
+  "modelId": "7fca7954-53f1-43bc-82ac-1e345d0c6a28",
   "modelAlias": "DCAT 3 Default Application Profile",
   "entities": {
     "https://mff-uk.github.io/specifications/dcat-dap#Catalog": {
